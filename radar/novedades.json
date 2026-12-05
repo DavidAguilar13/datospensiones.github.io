@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-28T20:59:02+00:00",
- "desde": "2026-11-23",
- "hasta": "2026-11-28",
+ "generado": "2026-12-05T21:19:48+00:00",
+ "desde": "2026-11-29",
+ "hasta": "2026-12-05",
  "primera_ejecucion": false,
  "temas": {
   "pensiones": "Pensiones y Seguridad Social",
@@ -12,120 +12,95 @@
  },
  "novedades": [
   {
-   "id": "BOE:BOE-A-2026-24907",
+   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-inicia-la-evaluacion-de-los-incentivos-para-impulsar-los-planes-de-pensiones-de-empleo/",
+   "fuente": "AIReF",
+   "temas": [
+    "pensiones"
+   ],
+   "titulo": "La AIReF inicia la evaluación de los incentivos para impulsar los planes de pensiones de empleo",
+   "detalle": "",
+   "fecha": "2026-12-03",
+   "url": "https://www.airef.es/es/noticias/la-airef-inicia-la-evaluacion-de-los-incentivos-para-impulsar-los-planes-de-pensiones-de-empleo/",
+   "en_analista": false
+  },
+  {
+   "id": "BBVA:https://www.bbvaresearch.com/publicaciones/espana-el-avance-de-la-afiliacion-se-modero-en-noviembre/",
+   "fuente": "BBVA Research",
+   "temas": [
+    "pensiones"
+   ],
+   "titulo": "España | El avance de la afiliación se moderó en noviembre",
+   "detalle": "",
+   "fecha": "2026-12-02",
+   "url": "https://www.bbvaresearch.com/publicaciones/espana-el-avance-de-la-afiliacion-se-modero-en-noviembre/",
+   "en_analista": false
+  },
+  {
+   "id": "BOE:BOE-A-2026-25482",
    "fuente": "BOE",
    "temas": [
     "pensiones"
    ],
-   "titulo": "Real Decreto 1035/2026, de 25 de noviembre, por el que se regula la Seguridad Social de las personas acogedoras especializadas de dedicación exclusiva.",
-   "detalle": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "fecha": "2026-11-27",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24907",
+   "titulo": "Orden ECM/1313/2026, de 22 de octubre, por la que se modifica la Orden ETD/554/2020, de 15 de junio, por la que se aprueban los modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras.",
+   "detalle": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+   "fecha": "2026-12-04",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25482",
    "en_analista": false
   },
   {
-   "id": "INE:IPC",
+   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-celebra-la-vi-jornada-con-las-administraciones-publicas-centrada-en-la-planificacion-fiscal-y-la-evaluacion-de-politicas-publicas/",
+   "fuente": "AIReF",
+   "temas": [
+    "estado"
+   ],
+   "titulo": "La AIReF celebra la VI Jornada con las Administraciones públicas centrada en la planificación fiscal y la evaluación de políticas públicas",
+   "detalle": "",
+   "fecha": "2026-11-30",
+   "url": "https://www.airef.es/es/noticias/la-airef-celebra-la-vi-jornada-con-las-administraciones-publicas-centrada-en-la-planificacion-fiscal-y-la-evaluacion-de-politicas-publicas/",
+   "en_analista": false
+  },
+  {
+   "id": "CaixaBank:https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/espana/deficit-publico-3t-se-mantiene",
+   "fuente": "CaixaBank Research",
+   "temas": [
+    "estado"
+   ],
+   "titulo": "El déficit público en el 3T se mantiene próximo al de hace un año, con ingresos y gastos creciendo a ritmos elevados",
+   "detalle": "",
+   "fecha": "2026-12-01",
+   "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/espana/deficit-publico-3t-se-mantiene",
+   "en_analista": false
+  },
+  {
+   "id": "INE:EMCR",
    "fuente": "INE",
-   "temas": [
-    "pensiones",
-    "vivienda"
-   ],
-   "titulo": "Índice de Precios de Consumo (IPC)",
-   "detalle": "17 tabla(s) actualizada(s), p. ej.: Tasa de variacion del índice general nacional. Series desde enero de 1961",
-   "fecha": "2026-11-27",
-   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176802&idp=1254735976607",
-   "en_analista": true
-  },
-  {
-   "id": "BOE:BOE-A-2026-24609",
-   "fuente": "BOE",
-   "temas": [
-    "estado"
-   ],
-   "titulo": "Cuestión de inconstitucionalidad n.º 6961-2026, en relación con el art. 49.b) de la Ley del Parlamento de Cataluña 2/2021, de 29 de diciembre, de medidas fiscales, financieras, administrativas y del sector público.",
-   "detalle": "TRIBUNAL CONSTITUCIONAL",
-   "fecha": "2026-11-24",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24609",
-   "en_analista": false
-  },
-  {
-   "id": "BOE:BOE-A-2026-24911",
-   "fuente": "BOE",
-   "temas": [
-    "estado"
-   ],
-   "titulo": "Real Decreto 1039/2026, de 25 de noviembre, por el que se modifica el Real Decreto 2033/2009, de 30 de diciembre, por el que se determinan los puestos tipo adscritos al Cuerpo de Secretarios Judiciales a efectos del complemento general de puesto, la asignación inicial del complemento específico y las retribuciones por sustituciones que impliquen el desempeño conjunto de otra función.",
-   "detalle": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "fecha": "2026-11-27",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24911",
-   "en_analista": false
-  },
-  {
-   "id": "BOE:BOE-A-2026-25020",
-   "fuente": "BOE",
-   "temas": [
-    "estado"
-   ],
-   "titulo": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 37/2026, de 17 de noviembre, por el que se aprueban medidas urgentes en materia de retribuciones del personal al servicio del sector público.",
-   "detalle": "CORTES GENERALES",
-   "fecha": "2026-11-28",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25020",
-   "en_analista": false
-  },
-  {
-   "id": "INE:EPA",
-   "fuente": "INE",
-   "temas": [
-    "estado",
-    "pensiones"
-   ],
-   "titulo": "Encuesta de Población Activa (EPA)",
-   "detalle": "62 tabla(s) actualizada(s), p. ej.: Asalariados con jornada a tiempo completo por comunidad autónoma y decil. Valores absolutos y porcentajes",
-   "fecha": "2026-11-25",
-   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176918&idp=1254735976595",
-   "en_analista": false
-  },
-  {
-   "id": "BOE:BOE-A-2026-25029",
-   "fuente": "BOE",
    "temas": [
     "demografia"
    ],
-   "titulo": "Real Decreto 1074/2026, de 26 de noviembre, por el que se regula el procedimiento de reconocimiento académico y profesional de las titulaciones universitarias oficiales obtenidas en sistemas universitarios extranjeros.",
-   "detalle": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-   "fecha": "2026-11-28",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25029",
+   "titulo": "Estadística de Migraciones y Cambios de Residencia",
+   "detalle": "145 tabla(s) actualizada(s), p. ej.: Emigraciones con destino al extranjero por año, edad (grandes grupos), año de llegada a España y nacionalidad (española/extranjera)",
+   "fecha": "2026-11-30",
+   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177098&idp=1254735573002",
    "en_analista": false
   },
   {
-   "id": "INE:ECP",
+   "id": "INE:IPV",
    "fuente": "INE",
-   "temas": [
-    "demografia",
-    "pensiones"
-   ],
-   "titulo": "Estadística Continua de Población",
-   "detalle": "15 tabla(s) actualizada(s), p. ej.: Población residente en islas por fecha, sexo y grupo de edad",
-   "fecha": "2026-11-24",
-   "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177095&idp=1254735572981",
-   "en_analista": false
-  },
-  {
-   "id": "BOE:BOE-A-2026-25021",
-   "fuente": "BOE",
    "temas": [
     "vivienda"
    ],
-   "titulo": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
-   "detalle": "CORTES GENERALES",
-   "fecha": "2026-11-28",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25021",
+   "titulo": "Índice de Precios de la Vivienda (IPV)",
+   "detalle": "2 tabla(s) actualizada(s), p. ej.: Índices por CCAA: general, vivienda nueva y de segunda mano",
+   "fecha": "2026-12-04",
+   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736152838&idp=1254735976607",
    "en_analista": false
   }
  ],
  "descartadas": {
-  "BBVA Research": 3,
-  "CaixaBank Research": 5
+  "BOE": 1,
+  "AIReF": 1,
+  "BBVA Research": 6,
+  "CaixaBank Research": 10
  },
  "errores": []
 }
