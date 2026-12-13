@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-05T21:19:48+00:00",
- "desde": "2026-11-29",
- "hasta": "2026-12-05",
+ "generado": "2026-12-13T05:16:03+00:00",
+ "desde": "2026-12-06",
+ "hasta": "2026-12-13",
  "primera_ejecucion": false,
  "temas": {
   "pensiones": "Pensiones y Seguridad Social",
@@ -12,95 +12,53 @@
  },
  "novedades": [
   {
-   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-inicia-la-evaluacion-de-los-incentivos-para-impulsar-los-planes-de-pensiones-de-empleo/",
-   "fuente": "AIReF",
-   "temas": [
-    "pensiones"
-   ],
-   "titulo": "La AIReF inicia la evaluación de los incentivos para impulsar los planes de pensiones de empleo",
-   "detalle": "",
-   "fecha": "2026-12-03",
-   "url": "https://www.airef.es/es/noticias/la-airef-inicia-la-evaluacion-de-los-incentivos-para-impulsar-los-planes-de-pensiones-de-empleo/",
-   "en_analista": false
-  },
-  {
-   "id": "BBVA:https://www.bbvaresearch.com/publicaciones/espana-el-avance-de-la-afiliacion-se-modero-en-noviembre/",
-   "fuente": "BBVA Research",
-   "temas": [
-    "pensiones"
-   ],
-   "titulo": "España | El avance de la afiliación se moderó en noviembre",
-   "detalle": "",
-   "fecha": "2026-12-02",
-   "url": "https://www.bbvaresearch.com/publicaciones/espana-el-avance-de-la-afiliacion-se-modero-en-noviembre/",
-   "en_analista": false
-  },
-  {
-   "id": "BOE:BOE-A-2026-25482",
+   "id": "BOE:BOE-A-2026-26114",
    "fuente": "BOE",
    "temas": [
     "pensiones"
    ],
-   "titulo": "Orden ECM/1313/2026, de 22 de octubre, por la que se modifica la Orden ETD/554/2020, de 15 de junio, por la que se aprueban los modelos de información estadística, contable y a efectos de supervisión de los fondos de pensiones y sus entidades gestoras.",
-   "detalle": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-   "fecha": "2026-12-04",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25482",
+   "titulo": "Resolución de 3 de diciembre de 2026, de la Tesorería General de la Seguridad Social, por la que se modifica el ámbito territorial de determinadas unidades de recaudación ejecutiva de la Seguridad Social.",
+   "detalle": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "fecha": "2026-12-12",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26114",
    "en_analista": false
   },
   {
-   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-celebra-la-vi-jornada-con-las-administraciones-publicas-centrada-en-la-planificacion-fiscal-y-la-evaluacion-de-politicas-publicas/",
+   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-evaluara-las-politicas-de-dependencia-educacion-medioambiente-transporte-y-vivienda-en-su-tercer-spending-review-2/",
+   "fuente": "AIReF",
+   "temas": [
+    "estado",
+    "vivienda"
+   ],
+   "titulo": "La AIReF evaluará las políticas de dependencia, educación, medioambiente, transporte y vivienda en su tercer Spending Review",
+   "detalle": "Informe en varias piezas: 2 publicadas ese día",
+   "fecha": "2026-12-09",
+   "url": "https://www.airef.es/es/noticias/la-airef-evaluara-las-politicas-de-dependencia-educacion-medioambiente-transporte-y-vivienda-en-su-tercer-spending-review-2/",
+   "en_analista": false,
+   "relacionadas": [
+    {
+     "titulo": "La AIReF evaluará las políticas de dependencia, educación, medioambiente, transporte y vivienda en su tercer Spending Review",
+     "url": "https://www.airef.es/es/noticias/la-airef-evaluara-las-politicas-de-dependencia-educacion-medioambiente-transporte-y-vivienda-en-su-tercer-spending-review/"
+    }
+   ]
+  },
+  {
+   "id": "AIReF:https://www.airef.es/es/divulgacion/evaluar-para-gastar-mejor-el-nuevo-spending-review-2027-2031/",
    "fuente": "AIReF",
    "temas": [
     "estado"
    ],
-   "titulo": "La AIReF celebra la VI Jornada con las Administraciones públicas centrada en la planificación fiscal y la evaluación de políticas públicas",
+   "titulo": "Evaluar para gastar mejor: el nuevo Spending Review 2027-2031",
    "detalle": "",
-   "fecha": "2026-11-30",
-   "url": "https://www.airef.es/es/noticias/la-airef-celebra-la-vi-jornada-con-las-administraciones-publicas-centrada-en-la-planificacion-fiscal-y-la-evaluacion-de-politicas-publicas/",
-   "en_analista": false
-  },
-  {
-   "id": "CaixaBank:https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/espana/deficit-publico-3t-se-mantiene",
-   "fuente": "CaixaBank Research",
-   "temas": [
-    "estado"
-   ],
-   "titulo": "El déficit público en el 3T se mantiene próximo al de hace un año, con ingresos y gastos creciendo a ritmos elevados",
-   "detalle": "",
-   "fecha": "2026-12-01",
-   "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/espana/deficit-publico-3t-se-mantiene",
-   "en_analista": false
-  },
-  {
-   "id": "INE:EMCR",
-   "fuente": "INE",
-   "temas": [
-    "demografia"
-   ],
-   "titulo": "Estadística de Migraciones y Cambios de Residencia",
-   "detalle": "145 tabla(s) actualizada(s), p. ej.: Emigraciones con destino al extranjero por año, edad (grandes grupos), año de llegada a España y nacionalidad (española/extranjera)",
-   "fecha": "2026-11-30",
-   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177098&idp=1254735573002",
-   "en_analista": false
-  },
-  {
-   "id": "INE:IPV",
-   "fuente": "INE",
-   "temas": [
-    "vivienda"
-   ],
-   "titulo": "Índice de Precios de la Vivienda (IPV)",
-   "detalle": "2 tabla(s) actualizada(s), p. ej.: Índices por CCAA: general, vivienda nueva y de segunda mano",
-   "fecha": "2026-12-04",
-   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736152838&idp=1254735976607",
+   "fecha": "2026-12-11",
+   "url": "https://www.airef.es/es/divulgacion/evaluar-para-gastar-mejor-el-nuevo-spending-review-2027-2031/",
    "en_analista": false
   }
  ],
  "descartadas": {
-  "BOE": 1,
   "AIReF": 1,
-  "BBVA Research": 6,
-  "CaixaBank Research": 10
+  "BBVA Research": 4,
+  "CaixaBank Research": 16
  },
  "errores": []
 }
