@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-13T05:16:03+00:00",
- "desde": "2026-12-06",
- "hasta": "2026-12-13",
+ "generado": "2026-12-19T17:41:31+00:00",
+ "desde": "2026-12-14",
+ "hasta": "2026-12-19",
  "primera_ejecucion": false,
  "temas": {
   "pensiones": "Pensiones y Seguridad Social",
@@ -12,53 +12,108 @@
  },
  "novedades": [
   {
-   "id": "BOE:BOE-A-2026-26114",
+   "id": "BOE:BOE-A-2026-26373",
    "fuente": "BOE",
    "temas": [
     "pensiones"
    ],
-   "titulo": "Resolución de 3 de diciembre de 2026, de la Tesorería General de la Seguridad Social, por la que se modifica el ámbito territorial de determinadas unidades de recaudación ejecutiva de la Seguridad Social.",
-   "detalle": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
-   "fecha": "2026-12-12",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26114",
+   "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+   "detalle": "JEFATURA DEL ESTADO",
+   "fecha": "2026-12-16",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
    "en_analista": false
   },
   {
-   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-evaluara-las-politicas-de-dependencia-educacion-medioambiente-transporte-y-vivienda-en-su-tercer-spending-review-2/",
-   "fuente": "AIReF",
+   "id": "INE:IPC",
+   "fuente": "INE",
    "temas": [
-    "estado",
+    "pensiones",
     "vivienda"
    ],
-   "titulo": "La AIReF evaluará las políticas de dependencia, educación, medioambiente, transporte y vivienda en su tercer Spending Review",
-   "detalle": "Informe en varias piezas: 2 publicadas ese día",
-   "fecha": "2026-12-09",
-   "url": "https://www.airef.es/es/noticias/la-airef-evaluara-las-politicas-de-dependencia-educacion-medioambiente-transporte-y-vivienda-en-su-tercer-spending-review-2/",
-   "en_analista": false,
-   "relacionadas": [
-    {
-     "titulo": "La AIReF evaluará las políticas de dependencia, educación, medioambiente, transporte y vivienda en su tercer Spending Review",
-     "url": "https://www.airef.es/es/noticias/la-airef-evaluara-las-politicas-de-dependencia-educacion-medioambiente-transporte-y-vivienda-en-su-tercer-spending-review/"
-    }
-   ]
+   "titulo": "Índice de Precios de Consumo (IPC)",
+   "detalle": "27 tabla(s) actualizada(s), p. ej.: Tasa de variacion del índice general nacional. Series desde enero de 1961",
+   "fecha": "2026-12-15",
+   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176802&idp=1254735976607",
+   "en_analista": true
   },
   {
-   "id": "AIReF:https://www.airef.es/es/divulgacion/evaluar-para-gastar-mejor-el-nuevo-spending-review-2027-2031/",
-   "fuente": "AIReF",
+   "id": "INE:ETCL",
+   "fuente": "INE",
+   "temas": [
+    "pensiones",
+    "vivienda"
+   ],
+   "titulo": "Encuesta Trimestral de Coste Laboral (ETCL)",
+   "detalle": "37 tabla(s) actualizada(s), p. ej.: Coste laboral por hora efectiva por divisiones de la CNAE-09",
+   "fecha": "2026-12-17",
+   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736045053&idp=1254735976596",
+   "en_analista": true
+  },
+  {
+   "id": "BBVA:https://www.bbvaresearch.com/publicaciones/espana-observatorio-fiscal-diciembre-2026/",
+   "fuente": "BBVA Research",
    "temas": [
     "estado"
    ],
-   "titulo": "Evaluar para gastar mejor: el nuevo Spending Review 2027-2031",
+   "titulo": "España | Observatorio fiscal. Diciembre 2026",
    "detalle": "",
-   "fecha": "2026-12-11",
-   "url": "https://www.airef.es/es/divulgacion/evaluar-para-gastar-mejor-el-nuevo-spending-review-2027-2031/",
+   "fecha": "2026-12-18",
+   "url": "https://www.bbvaresearch.com/publicaciones/espana-observatorio-fiscal-diciembre-2026/",
+   "en_analista": false
+  },
+  {
+   "id": "BBVA:https://www.bbvaresearch.com/publicaciones/espana-observatorio-inmobiliario-diciembre-2026/",
+   "fuente": "BBVA Research",
+   "temas": [
+    "vivienda"
+   ],
+   "titulo": "España | Observatorio Inmobiliario. Diciembre 2026",
+   "detalle": "",
+   "fecha": "2026-12-15",
+   "url": "https://www.bbvaresearch.com/publicaciones/espana-observatorio-inmobiliario-diciembre-2026/",
+   "en_analista": false
+  },
+  {
+   "id": "BOE:BOE-A-2026-26374",
+   "fuente": "BOE",
+   "temas": [
+    "vivienda"
+   ],
+   "titulo": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.",
+   "detalle": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "fecha": "2026-12-16",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374",
+   "en_analista": false
+  },
+  {
+   "id": "BOE:BOE-A-2026-26580",
+   "fuente": "BOE",
+   "temas": [
+    "vivienda"
+   ],
+   "titulo": "Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+   "detalle": "COMUNIDAD DE MADRID",
+   "fecha": "2026-12-19",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580",
+   "en_analista": false
+  },
+  {
+   "id": "INE:IRAV",
+   "fuente": "INE",
+   "temas": [
+    "vivienda"
+   ],
+   "titulo": "Índice de Referencia de Arrendamientos de Vivienda",
+   "detalle": "1 tabla(s) actualizada(s), p. ej.: Índice de Referencia de Arrendamientos de Vivienda",
+   "fecha": "2026-12-15",
+   "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177110&idp=1254735976607",
    "en_analista": false
   }
  ],
  "descartadas": {
-  "AIReF": 1,
-  "BBVA Research": 4,
-  "CaixaBank Research": 16
+  "AIReF": 5,
+  "BBVA Research": 5,
+  "CaixaBank Research": 3
  },
  "errores": []
 }
