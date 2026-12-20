@@ -1,72 +1,72 @@
 {
-  "generado": "2026-11-29T21:27Z",
+  "generado": "2026-12-20T17:56Z",
   "datos": {
-    "pensiones": "2026-10",
-    "pensionistas": "2026-10",
-    "salarios_ultimo_trimestre": "2026-T2",
+    "pensiones": "2026-11",
+    "pensionistas": "2026-11",
+    "salarios_ultimo_trimestre": "2026-T3",
     "seguridad_social_ultimo_trimestre": "2026-T2"
   },
   "web": "https://davidaguilar13.github.io/datospensiones.github.io/",
   "temas": [
     {
       "id": "novedades_mes",
-      "titulo": "Pensiones: lo nuevo de 2026-10",
+      "titulo": "Pensiones: lo nuevo de 2026-11",
       "pregunta": "¿Qué ha cambiado en el último dato publicado?",
       "cifras": [
         {
           "id": "media_ultimo_mes",
-          "texto": "Pensión media del sistema (2026-10)",
-          "valor": 1376.14,
+          "texto": "Pensión media del sistema (2026-11)",
+          "valor": 1379.05,
           "unidad": "€/mes",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
         },
         {
           "id": "num_pensiones",
-          "texto": "Número de pensiones (2026-10)",
-          "valor": 10565782,
+          "texto": "Número de pensiones (2026-11)",
+          "valor": 10568107,
           "unidad": "pensiones",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
         },
         {
           "id": "var_mensual_num",
-          "texto": "Pensiones nuevas netas en el último mes (2026-09 → 2026-10)",
-          "valor": 18365,
+          "texto": "Pensiones nuevas netas en el último mes (2026-10 → 2026-11)",
+          "valor": 2325,
           "unidad": "pensiones",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
         },
         {
           "id": "var_interanual_media_nominal",
-          "texto": "Variación interanual de la pensión media, nominal (2025-10 → 2026-10)",
-          "valor": 4.6,
+          "texto": "Variación interanual de la pensión media, nominal (2025-11 → 2026-11)",
+          "valor": 4.7,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
         },
         {
           "id": "var_interanual_media_real",
-          "texto": "Variación interanual de la pensión media, real (2025-10 → 2026-10)",
-          "valor": -0.2,
+          "texto": "Variación interanual de la pensión media, real (2025-11 → 2026-11)",
+          "valor": 0.7,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
         },
         {
           "id": "var_interanual_num",
-          "texto": "Variación interanual del número de pensiones (2025-10 → 2026-10)",
-          "valor": 1.6,
+          "texto": "Variación interanual del número de pensiones (2025-11 → 2026-11)",
+          "valor": 1.4,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
         },
         {
           "id": "prov_mas_sube",
           "texto": "Provincia donde más sube la pensión media en un año",
-          "valor": 5.9,
+          "valor": 6.3,
           "unidad": "%",
-          "detalle": "Cuenca",
+          "detalle": "Ceuta",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
         },
         {
           "id": "prov_menos_sube",
           "texto": "Provincia donde menos sube la pensión media en un año",
-          "valor": 3.8,
+          "valor": 3.9,
           "unidad": "%",
           "detalle": "Asturias",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema)"
@@ -74,35 +74,35 @@
         {
           "id": "var_interanual_real_jub",
           "texto": "Variación interanual real de la pensión media de jubilación",
-          "valor": -0.4,
+          "valor": 0.5,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
         },
         {
           "id": "var_interanual_real_viu",
           "texto": "Variación interanual real de la pensión media de viudedad",
-          "valor": -0.6,
+          "valor": 0.3,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
         },
         {
           "id": "var_interanual_real_ip",
           "texto": "Variación interanual real de la pensión media de incapacidad permanente",
-          "valor": -1.1,
+          "valor": -0.4,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
         },
         {
           "id": "real_desde_2010_nacional",
-          "texto": "Variación real de la pensión media en España, 2010-01 a 2026-10",
-          "valor": 22.7,
+          "texto": "Variación real de la pensión media en España, 2010-01 a 2026-11",
+          "valor": 23.7,
           "unidad": "%",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
         },
         {
           "id": "real_desde_2010_max",
           "texto": "Provincia con mayor subida real desde 2010",
-          "valor": 30.6,
+          "valor": 31.7,
           "unidad": "%",
           "detalle": "Soria",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
@@ -110,7 +110,7 @@
         {
           "id": "real_desde_2010_min",
           "texto": "Provincia con menor subida real desde 2010",
-          "valor": 17.1,
+          "valor": 17.9,
           "unidad": "%",
           "detalle": "Huelva",
           "fuente": "INSS, pensiones contributivas en vigor (total sistema); INE, IPC general"
@@ -384,42 +384,42 @@
         {
           "id": "gini",
           "texto": "Índice de Gini de los pensionistas (aprox.)",
-          "valor": 0.295,
+          "valor": 0.294,
           "unidad": "",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
         {
           "id": "brecha_genero",
           "texto": "Brecha de género en el importe medio por pensionista",
-          "valor": 21.2,
+          "valor": 21.1,
           "unidad": "%",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
         {
           "id": "mediana",
           "texto": "Pensionista mediano (aprox.)",
-          "valor": 1261.0,
+          "valor": 1263.0,
           "unidad": "€/mes",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
         {
           "id": "mediana_mujeres",
           "texto": "Pensionista mediana, mujeres (aprox.)",
-          "valor": 1044.0,
+          "valor": 1046.0,
           "unidad": "€/mes",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
         {
           "id": "mediana_hombres",
           "texto": "Pensionista mediano, hombres (aprox.)",
-          "valor": 1442.0,
+          "valor": 1446.0,
           "unidad": "€/mes",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
         {
           "id": "p90_p10",
           "texto": "P90/P10",
-          "valor": 4.11,
+          "valor": 4.08,
           "unidad": "veces",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
@@ -440,14 +440,14 @@
         {
           "id": "bajo_smi",
           "texto": "Pensionistas por debajo del SMI",
-          "valor": 47.9,
+          "valor": 47.8,
           "unidad": "%",
           "fuente": "INSS, pensionistas por tramos de cuantía"
         },
         {
           "id": "bajo_smi_max",
           "texto": "Provincia con más pensionistas bajo el SMI",
-          "valor": 66.8,
+          "valor": 66.5,
           "unidad": "%",
           "detalle": "Ourense",
           "fuente": "INSS, pensionistas por tramos de cuantía"
@@ -455,7 +455,7 @@
         {
           "id": "bajo_smi_min",
           "texto": "Provincia con menos pensionistas bajo el SMI",
-          "valor": 29.8,
+          "valor": 29.7,
           "unidad": "%",
           "detalle": "Álava",
           "fuente": "INSS, pensionistas por tramos de cuantía"
