@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-19T17:41:31+00:00",
- "desde": "2026-12-14",
- "hasta": "2026-12-19",
+ "generado": "2026-12-26T18:09:57+00:00",
+ "desde": "2026-12-20",
+ "hasta": "2026-12-26",
  "primera_ejecucion": false,
  "temas": {
   "pensiones": "Pensiones y Seguridad Social",
@@ -12,108 +12,94 @@
  },
  "novedades": [
   {
-   "id": "BOE:BOE-A-2026-26373",
+   "id": "BOE:BOE-A-2026-27038",
    "fuente": "BOE",
    "temas": [
     "pensiones"
    ],
-   "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
-   "detalle": "JEFATURA DEL ESTADO",
-   "fecha": "2026-12-16",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+   "titulo": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+   "detalle": "CORTES GENERALES",
+   "fecha": "2026-12-24",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038",
    "en_analista": false
   },
   {
-   "id": "INE:IPC",
-   "fuente": "INE",
-   "temas": [
-    "pensiones",
-    "vivienda"
-   ],
-   "titulo": "Índice de Precios de Consumo (IPC)",
-   "detalle": "27 tabla(s) actualizada(s), p. ej.: Tasa de variacion del índice general nacional. Series desde enero de 1961",
-   "fecha": "2026-12-15",
-   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176802&idp=1254735976607",
-   "en_analista": true
-  },
-  {
-   "id": "INE:ETCL",
-   "fuente": "INE",
-   "temas": [
-    "pensiones",
-    "vivienda"
-   ],
-   "titulo": "Encuesta Trimestral de Coste Laboral (ETCL)",
-   "detalle": "37 tabla(s) actualizada(s), p. ej.: Coste laboral por hora efectiva por divisiones de la CNAE-09",
-   "fecha": "2026-12-17",
-   "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736045053&idp=1254735976596",
-   "en_analista": true
-  },
-  {
-   "id": "BBVA:https://www.bbvaresearch.com/publicaciones/espana-observatorio-fiscal-diciembre-2026/",
-   "fuente": "BBVA Research",
+   "id": "AIReF:https://www.airef.es/es/centro-documental/documentos-tecnicos/quinta-evaluacion-de-las-previsiones-macroeconomicas-y-fiscales-de-la-airef/",
+   "fuente": "AIReF",
    "temas": [
     "estado"
    ],
-   "titulo": "España | Observatorio fiscal. Diciembre 2026",
+   "titulo": "Quinta evaluación de las previsiones macroeconómicas y fiscales de la AIReF",
    "detalle": "",
-   "fecha": "2026-12-18",
-   "url": "https://www.bbvaresearch.com/publicaciones/espana-observatorio-fiscal-diciembre-2026/",
+   "fecha": "2026-12-22",
+   "url": "https://www.airef.es/es/centro-documental/documentos-tecnicos/quinta-evaluacion-de-las-previsiones-macroeconomicas-y-fiscales-de-la-airef/",
    "en_analista": false
   },
   {
-   "id": "BBVA:https://www.bbvaresearch.com/publicaciones/espana-observatorio-inmobiliario-diciembre-2026/",
-   "fuente": "BBVA Research",
+   "id": "AIReF:https://www.airef.es/es/noticias/la-airef-preve-que-la-reduccion-de-la-deuda-publica-pierda-impulso-ante-la-moderacion-del-crecimiento-y-el-encarecimiento-de-la-financiacion/",
+   "fuente": "AIReF",
    "temas": [
-    "vivienda"
+    "estado"
    ],
-   "titulo": "España | Observatorio Inmobiliario. Diciembre 2026",
+   "titulo": "La AIReF prevé que la reducción de la deuda pública pierda impulso ante la moderación del crecimiento y el encarecimiento de la financiación",
    "detalle": "",
-   "fecha": "2026-12-15",
-   "url": "https://www.bbvaresearch.com/publicaciones/espana-observatorio-inmobiliario-diciembre-2026/",
+   "fecha": "2026-12-23",
+   "url": "https://www.airef.es/es/noticias/la-airef-preve-que-la-reduccion-de-la-deuda-publica-pierda-impulso-ante-la-moderacion-del-crecimiento-y-el-encarecimiento-de-la-financiacion/",
    "en_analista": false
   },
   {
-   "id": "BOE:BOE-A-2026-26374",
+   "id": "BOE:BOE-A-2026-27039",
    "fuente": "BOE",
    "temas": [
-    "vivienda"
+    "demografia"
    ],
-   "titulo": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.",
-   "detalle": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "fecha": "2026-12-16",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374",
+   "titulo": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+   "detalle": "CORTES GENERALES",
+   "fecha": "2026-12-24",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039",
    "en_analista": false
   },
   {
-   "id": "BOE:BOE-A-2026-26580",
-   "fuente": "BOE",
-   "temas": [
-    "vivienda"
-   ],
-   "titulo": "Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
-   "detalle": "COMUNIDAD DE MADRID",
-   "fecha": "2026-12-19",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580",
-   "en_analista": false
-  },
-  {
-   "id": "INE:IRAV",
+   "id": "INE:EMN",
    "fuente": "INE",
    "temas": [
+    "demografia"
+   ],
+   "titulo": "Estimación Mensual de Nacimientos",
+   "detalle": "7 tabla(s) actualizada(s), p. ej.: Diferencia absoluta interanual de los nacimientos acumulados. Total nacional, CCAA y provincias",
+   "fecha": "2026-12-23",
+   "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177079&idp=1254735573002",
+   "en_analista": false
+  },
+  {
+   "id": "BOE:BOE-A-2026-26914",
+   "fuente": "BOE",
+   "temas": [
     "vivienda"
    ],
-   "titulo": "Índice de Referencia de Arrendamientos de Vivienda",
-   "detalle": "1 tabla(s) actualizada(s), p. ej.: Índice de Referencia de Arrendamientos de Vivienda",
-   "fecha": "2026-12-15",
-   "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177110&idp=1254735976607",
+   "titulo": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
+   "detalle": "TRIBUNAL CONSTITUCIONAL",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26914",
+   "en_analista": false
+  },
+  {
+   "id": "CaixaBank:https://www.caixabankresearch.com/es/podcast/analisis-sectorial/inmobiliario/deseos-2027-mejorar-acceso-vivienda-espana",
+   "fuente": "CaixaBank Research",
+   "temas": [
+    "vivienda"
+   ],
+   "titulo": "Deseos para 2027: mejorar el acceso a la vivienda en España",
+   "detalle": "",
+   "fecha": "2026-12-22",
+   "url": "https://www.caixabankresearch.com/es/podcast/analisis-sectorial/inmobiliario/deseos-2027-mejorar-acceso-vivienda-espana",
    "en_analista": false
   }
  ],
  "descartadas": {
-  "AIReF": 5,
-  "BBVA Research": 5,
-  "CaixaBank Research": 3
+  "AIReF": 2,
+  "BBVA Research": 3,
+  "CaixaBank Research": 1
  },
  "errores": []
 }
