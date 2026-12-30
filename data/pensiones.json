@@ -1,357 +1,357 @@
 {
-  "periodo": "2026-11",
-  "fecha_datos": "2026-11-01",
+  "periodo": "2026-12",
+  "fecha_datos": "2026-12-01",
   "fuente": {
     "nombre": "Instituto Nacional de la Seguridad Social (INSS)",
     "url": "https://www.seg-social.es",
-    "fichero": "CA202611.xlsx",
+    "fichero": "CA202612.xlsx",
     "hoja": "CA_Total sistema"
   },
   "nacional": {
     "total": {
-      "num": 10568107,
-      "media": 1379.05
+      "num": 10592530,
+      "media": 1379.33
     },
     "jub": {
-      "num": 6787474,
-      "media": 1580.58
+      "num": 6807340,
+      "media": 1580.71
     },
     "ip": {
-      "num": 1062266,
-      "media": 1255.78
+      "num": 1063378,
+      "media": 1255.65
     },
     "viu": {
-      "num": 2339759,
-      "media": 978.3
+      "num": 2342444,
+      "media": 978.31
     },
     "orf": {
-      "num": 331512,
-      "media": 554.7
+      "num": 332242,
+      "media": 554.61
     },
     "fam": {
-      "num": 47096,
-      "media": 826.94
+      "num": 47126,
+      "media": 827.87
     }
   },
   "provincias": {
     "01": {
       "nombre": "Álava",
       "total": {
-        "num": 86199,
-        "media": 1715.98
+        "num": 86366,
+        "media": 1716.45
       },
       "jub": {
-        "num": 59788,
-        "media": 1930.04
+        "num": 59929,
+        "media": 1930.52
       },
       "ip": {
-        "num": 6853,
-        "media": 1584.35
+        "num": 6851,
+        "media": 1584.71
       },
       "viu": {
-        "num": 17340,
-        "media": 1166.88
+        "num": 17364,
+        "media": 1166.58
       },
       "orf": {
-        "num": 2059,
-        "media": 620.04
+        "num": 2062,
+        "media": 620.37
       },
       "fam": {
-        "num": 159,
-        "media": 972.9
+        "num": 160,
+        "media": 975.53
       }
     },
     "02": {
       "nombre": "Albacete",
       "total": {
-        "num": 78040,
-        "media": 1267.9
+        "num": 78213,
+        "media": 1269.21
       },
       "jub": {
-        "num": 49254,
-        "media": 1450.94
+        "num": 49445,
+        "media": 1452.31
       },
       "ip": {
-        "num": 6865,
-        "media": 1184.01
+        "num": 6849,
+        "media": 1183.13
       },
       "viu": {
-        "num": 18350,
-        "media": 938.86
+        "num": 18342,
+        "media": 939.11
       },
       "orf": {
-        "num": 2809,
-        "media": 560.55
+        "num": 2816,
+        "media": 560.69
       },
       "fam": {
-        "num": 762,
-        "media": 723.43
+        "num": 761,
+        "media": 725.06
       }
     },
     "03": {
       "nombre": "Alicante",
       "total": {
-        "num": 357878,
-        "media": 1199.6
+        "num": 358831,
+        "media": 1199.82
       },
       "jub": {
-        "num": 235674,
-        "media": 1354.99
+        "num": 236513,
+        "media": 1355.05
       },
       "ip": {
-        "num": 25938,
-        "media": 1155.23
+        "num": 25891,
+        "media": 1155.17
       },
       "viu": {
-        "num": 82909,
-        "media": 881.87
+        "num": 83072,
+        "media": 881.59
       },
       "orf": {
-        "num": 12082,
-        "media": 488.71
+        "num": 12087,
+        "media": 489.48
       },
       "fam": {
-        "num": 1275,
-        "media": 776.4
+        "num": 1268,
+        "media": 778.0
       }
     },
     "04": {
       "nombre": "Almería",
       "total": {
-        "num": 124052,
-        "media": 1139.49
+        "num": 124666,
+        "media": 1139.08
       },
       "jub": {
-        "num": 76527,
-        "media": 1303.19
+        "num": 76948,
+        "media": 1302.47
       },
       "ip": {
-        "num": 12197,
-        "media": 1168.31
+        "num": 12262,
+        "media": 1166.74
       },
       "viu": {
-        "num": 29316,
-        "media": 833.45
+        "num": 29414,
+        "media": 833.72
       },
       "orf": {
-        "num": 5475,
-        "media": 461.32
+        "num": 5503,
+        "media": 460.42
       },
       "fam": {
-        "num": 537,
-        "media": 776.36
+        "num": 539,
+        "media": 777.77
       }
     },
     "05": {
       "nombre": "Ávila",
       "total": {
-        "num": 40741,
-        "media": 1225.01
+        "num": 40820,
+        "media": 1226.17
       },
       "jub": {
-        "num": 26173,
-        "media": 1385.57
+        "num": 26258,
+        "media": 1386.55
       },
       "ip": {
-        "num": 3653,
-        "media": 1130.35
+        "num": 3650,
+        "media": 1132.09
       },
       "viu": {
-        "num": 9458,
-        "media": 910.0
+        "num": 9449,
+        "media": 910.11
       },
       "orf": {
-        "num": 1225,
-        "media": 595.11
+        "num": 1229,
+        "media": 595.55
       },
       "fam": {
-        "num": 232,
-        "media": 770.48
+        "num": 234,
+        "media": 771.07
       }
     },
     "06": {
       "nombre": "Badajoz",
       "total": {
-        "num": 147980,
-        "media": 1184.78
+        "num": 148277,
+        "media": 1185.7
       },
       "jub": {
-        "num": 84620,
-        "media": 1371.12
+        "num": 84961,
+        "media": 1371.92
       },
       "ip": {
-        "num": 20787,
-        "media": 1082.54
+        "num": 20752,
+        "media": 1082.67
       },
       "viu": {
-        "num": 35130,
-        "media": 922.27
+        "num": 35124,
+        "media": 922.04
       },
       "orf": {
         "num": 5863,
-        "media": 553.84
+        "media": 553.94
       },
       "fam": {
-        "num": 1580,
-        "media": 728.44
+        "num": 1577,
+        "media": 730.74
       }
     },
     "07": {
       "nombre": "Illes Balears",
       "total": {
-        "num": 217321,
-        "media": 1290.58
+        "num": 218238,
+        "media": 1289.93
       },
       "jub": {
-        "num": 147213,
-        "media": 1462.85
+        "num": 148071,
+        "media": 1461.47
       },
       "ip": {
-        "num": 18233,
-        "media": 1193.96
+        "num": 18176,
+        "media": 1192.95
       },
       "viu": {
-        "num": 45767,
-        "media": 883.71
+        "num": 45846,
+        "media": 883.59
       },
       "orf": {
-        "num": 5990,
-        "media": 469.2
+        "num": 6028,
+        "media": 468.42
       },
       "fam": {
-        "num": 118,
-        "media": 812.38
+        "num": 117,
+        "media": 813.41
       }
     },
     "08": {
       "nombre": "Barcelona",
       "total": {
-        "num": 1359646,
-        "media": 1474.06
+        "num": 1362264,
+        "media": 1474.26
       },
       "jub": {
-        "num": 913926,
-        "media": 1659.47
+        "num": 916080,
+        "media": 1659.68
       },
       "ip": {
-        "num": 121098,
-        "media": 1419.55
+        "num": 121042,
+        "media": 1419.06
       },
       "viu": {
-        "num": 287518,
-        "media": 1023.67
+        "num": 287916,
+        "media": 1023.77
       },
       "orf": {
-        "num": 36007,
-        "media": 564.51
+        "num": 36131,
+        "media": 564.48
       },
       "fam": {
-        "num": 1097,
-        "media": 923.4
+        "num": 1095,
+        "media": 925.84
       }
     },
     "09": {
       "nombre": "Burgos",
       "total": {
-        "num": 95923,
-        "media": 1481.42
+        "num": 96081,
+        "media": 1482.06
       },
       "jub": {
-        "num": 67074,
-        "media": 1669.88
+        "num": 67241,
+        "media": 1670.0
       },
       "ip": {
-        "num": 5517,
-        "media": 1382.17
+        "num": 5509,
+        "media": 1384.21
       },
       "viu": {
-        "num": 20335,
-        "media": 1013.76
+        "num": 20331,
+        "media": 1014.27
       },
       "orf": {
-        "num": 2688,
-        "media": 586.65
+        "num": 2692,
+        "media": 586.57
       },
       "fam": {
-        "num": 309,
-        "media": 904.12
+        "num": 308,
+        "media": 906.12
       }
     },
     "10": {
       "nombre": "Cáceres",
       "total": {
-        "num": 102813,
-        "media": 1168.86
+        "num": 103047,
+        "media": 1169.47
       },
       "jub": {
-        "num": 64608,
-        "media": 1324.56
+        "num": 64798,
+        "media": 1324.72
       },
       "ip": {
-        "num": 10995,
-        "media": 1095.83
+        "num": 11036,
+        "media": 1096.38
       },
       "viu": {
-        "num": 23461,
-        "media": 866.69
+        "num": 23473,
+        "media": 867.15
       },
       "orf": {
-        "num": 3104,
-        "media": 559.61
+        "num": 3091,
+        "media": 561.51
       },
       "fam": {
-        "num": 645,
-        "media": 740.54
+        "num": 649,
+        "media": 742.39
       }
     },
     "11": {
       "nombre": "Cádiz",
       "total": {
-        "num": 241050,
-        "media": 1367.66
+        "num": 241633,
+        "media": 1368.45
       },
       "jub": {
-        "num": 134153,
-        "media": 1621.25
+        "num": 134670,
+        "media": 1621.46
       },
       "ip": {
-        "num": 36571,
-        "media": 1244.57
+        "num": 36573,
+        "media": 1246.07
       },
       "viu": {
-        "num": 57301,
-        "media": 1022.26
+        "num": 57349,
+        "media": 1022.25
       },
       "orf": {
-        "num": 10083,
-        "media": 565.77
+        "num": 10076,
+        "media": 565.97
       },
       "fam": {
-        "num": 2942,
-        "media": 810.0
+        "num": 2965,
+        "media": 809.75
       }
     },
     "12": {
       "nombre": "Castellón",
       "total": {
-        "num": 144451,
-        "media": 1250.79
+        "num": 144848,
+        "media": 1251.47
       },
       "jub": {
-        "num": 93310,
-        "media": 1411.23
+        "num": 93594,
+        "media": 1411.7
       },
       "ip": {
-        "num": 15724,
-        "media": 1209.02
+        "num": 15766,
+        "media": 1210.02
       },
       "viu": {
-        "num": 30721,
-        "media": 896.06
+        "num": 30776,
+        "media": 897.08
       },
       "orf": {
-        "num": 4466,
-        "media": 508.48
+        "num": 4482,
+        "media": 507.58
       },
       "fam": {
         "num": 230,
@@ -361,186 +361,186 @@
     "13": {
       "nombre": "Ciudad Real",
       "total": {
-        "num": 108946,
-        "media": 1294.7
+        "num": 109248,
+        "media": 1295.23
       },
       "jub": {
-        "num": 59905,
-        "media": 1522.8
+        "num": 60088,
+        "media": 1523.4
       },
       "ip": {
-        "num": 18025,
-        "media": 1137.19
+        "num": 18126,
+        "media": 1136.95
       },
       "viu": {
-        "num": 26150,
-        "media": 1006.51
+        "num": 26164,
+        "media": 1006.57
       },
       "orf": {
-        "num": 3959,
-        "media": 576.6
+        "num": 3963,
+        "media": 578.12
       },
       "fam": {
         "num": 907,
-        "media": 802.99
+        "media": 802.55
       }
     },
     "14": {
       "nombre": "Córdoba",
       "total": {
-        "num": 187134,
-        "media": 1166.93
+        "num": 187545,
+        "media": 1167.7
       },
       "jub": {
-        "num": 118309,
-        "media": 1331.81
+        "num": 118670,
+        "media": 1332.19
       },
       "ip": {
-        "num": 18146,
-        "media": 1111.57
+        "num": 18204,
+        "media": 1113.06
       },
       "viu": {
-        "num": 42539,
-        "media": 845.38
+        "num": 42536,
+        "media": 845.57
       },
       "orf": {
-        "num": 6734,
-        "media": 532.57
+        "num": 6725,
+        "media": 532.78
       },
       "fam": {
-        "num": 1406,
-        "media": 775.34
+        "num": 1410,
+        "media": 774.93
       }
     },
     "15": {
       "nombre": "A Coruña",
       "total": {
-        "num": 314770,
-        "media": 1245.94
+        "num": 315459,
+        "media": 1247.09
       },
       "jub": {
-        "num": 196757,
-        "media": 1433.3
+        "num": 197152,
+        "media": 1434.32
       },
       "ip": {
-        "num": 33393,
-        "media": 1148.8
+        "num": 33670,
+        "media": 1151.57
       },
       "viu": {
-        "num": 73188,
-        "media": 885.03
+        "num": 73201,
+        "media": 885.4
       },
       "orf": {
-        "num": 8943,
-        "media": 573.5
+        "num": 8952,
+        "media": 573.51
       },
       "fam": {
-        "num": 2489,
-        "media": 767.48
+        "num": 2484,
+        "media": 768.23
       }
     },
     "16": {
       "nombre": "Cuenca",
       "total": {
-        "num": 46713,
-        "media": 1203.32
+        "num": 46794,
+        "media": 1203.79
       },
       "jub": {
-        "num": 27500,
-        "media": 1374.82
+        "num": 27586,
+        "media": 1375.14
       },
       "ip": {
-        "num": 6636,
-        "media": 1106.08
+        "num": 6625,
+        "media": 1106.5
       },
       "viu": {
-        "num": 10688,
-        "media": 930.24
+        "num": 10695,
+        "media": 929.83
       },
       "orf": {
-        "num": 1577,
-        "media": 565.92
+        "num": 1580,
+        "media": 566.15
       },
       "fam": {
-        "num": 312,
-        "media": 731.67
+        "num": 308,
+        "media": 733.7
       }
     },
     "17": {
       "nombre": "Girona",
       "total": {
-        "num": 174554,
-        "media": 1304.55
+        "num": 175138,
+        "media": 1304.63
       },
       "jub": {
-        "num": 119272,
-        "media": 1471.79
+        "num": 119712,
+        "media": 1471.95
       },
       "ip": {
-        "num": 14715,
-        "media": 1248.93
+        "num": 14690,
+        "media": 1248.86
       },
       "viu": {
-        "num": 35831,
-        "media": 881.23
+        "num": 35992,
+        "media": 881.2
       },
       "orf": {
-        "num": 4681,
-        "media": 463.2
+        "num": 4687,
+        "media": 462.48
       },
       "fam": {
-        "num": 55,
-        "media": 887.6
+        "num": 57,
+        "media": 888.68
       }
     },
     "18": {
       "nombre": "Granada",
       "total": {
-        "num": 207582,
-        "media": 1190.58
+        "num": 208237,
+        "media": 1190.03
       },
       "jub": {
-        "num": 128761,
-        "media": 1365.25
+        "num": 129240,
+        "media": 1365.11
       },
       "ip": {
-        "num": 24978,
-        "media": 1176.34
+        "num": 25052,
+        "media": 1172.41
       },
       "viu": {
-        "num": 44750,
-        "media": 825.47
+        "num": 44806,
+        "media": 824.9
       },
       "orf": {
-        "num": 7587,
-        "media": 506.95
+        "num": 7628,
+        "media": 506.75
       },
       "fam": {
-        "num": 1506,
-        "media": 785.83
+        "num": 1511,
+        "media": 784.4
       }
     },
     "19": {
       "nombre": "Guadalajara",
       "total": {
-        "num": 48759,
-        "media": 1460.19
+        "num": 48916,
+        "media": 1460.59
       },
       "jub": {
-        "num": 31118,
-        "media": 1676.7
+        "num": 31257,
+        "media": 1676.56
       },
       "ip": {
-        "num": 6397,
-        "media": 1269.34
+        "num": 6381,
+        "media": 1269.87
       },
       "viu": {
-        "num": 9583,
-        "media": 1040.34
+        "num": 9610,
+        "media": 1040.71
       },
       "orf": {
-        "num": 1560,
-        "media": 543.32
+        "num": 1567,
+        "media": 544.15
       },
       "fam": {
         "num": 101,
@@ -550,159 +550,159 @@
     "20": {
       "nombre": "Gipuzkoa",
       "total": {
-        "num": 199318,
-        "media": 1662.58
+        "num": 199558,
+        "media": 1662.91
       },
       "jub": {
-        "num": 138050,
-        "media": 1864.38
+        "num": 138242,
+        "media": 1864.9
       },
       "ip": {
-        "num": 13131,
-        "media": 1630.94
+        "num": 13151,
+        "media": 1629.64
       },
       "viu": {
-        "num": 42851,
-        "media": 1143.27
+        "num": 42882,
+        "media": 1142.83
       },
       "orf": {
         "num": 4775,
-        "media": 643.5
+        "media": 643.9
       },
       "fam": {
-        "num": 511,
-        "media": 1029.94
+        "num": 508,
+        "media": 1034.62
       }
     },
     "21": {
       "nombre": "Huelva",
       "total": {
-        "num": 109152,
-        "media": 1249.91
+        "num": 109486,
+        "media": 1249.94
       },
       "jub": {
-        "num": 64278,
-        "media": 1460.85
+        "num": 64537,
+        "media": 1460.91
       },
       "ip": {
-        "num": 14457,
-        "media": 1111.9
+        "num": 14475,
+        "media": 1110.57
       },
       "viu": {
-        "num": 25258,
-        "media": 930.92
+        "num": 25293,
+        "media": 930.71
       },
       "orf": {
-        "num": 4319,
-        "media": 524.34
+        "num": 4335,
+        "media": 523.74
       },
       "fam": {
-        "num": 840,
-        "media": 806.26
+        "num": 846,
+        "media": 805.62
       }
     },
     "22": {
       "nombre": "Huesca",
       "total": {
-        "num": 55838,
-        "media": 1332.12
+        "num": 55961,
+        "media": 1332.58
       },
       "jub": {
-        "num": 36717,
-        "media": 1514.08
+        "num": 36865,
+        "media": 1513.96
       },
       "ip": {
-        "num": 4769,
-        "media": 1208.19
+        "num": 4739,
+        "media": 1208.06
       },
       "viu": {
         "num": 12690,
-        "media": 954.52
+        "media": 955.11
       },
       "orf": {
-        "num": 1587,
-        "media": 540.04
+        "num": 1593,
+        "media": 538.07
       },
       "fam": {
-        "num": 75,
-        "media": 787.62
+        "num": 74,
+        "media": 785.26
       }
     },
     "23": {
       "nombre": "Jaén",
       "total": {
-        "num": 155109,
-        "media": 1154.76
+        "num": 155354,
+        "media": 1155.63
       },
       "jub": {
-        "num": 89969,
-        "media": 1321.86
+        "num": 90214,
+        "media": 1322.69
       },
       "ip": {
-        "num": 23646,
-        "media": 1103.45
+        "num": 23678,
+        "media": 1103.63
       },
       "viu": {
-        "num": 35431,
-        "media": 867.57
+        "num": 35405,
+        "media": 867.55
       },
       "orf": {
-        "num": 5182,
-        "media": 523.62
+        "num": 5178,
+        "media": 524.86
       },
       "fam": {
-        "num": 881,
-        "media": 729.35
+        "num": 879,
+        "media": 729.66
       }
     },
     "24": {
       "nombre": "León",
       "total": {
-        "num": 140839,
-        "media": 1378.47
+        "num": 141137,
+        "media": 1378.0
       },
       "jub": {
-        "num": 88613,
-        "media": 1584.33
+        "num": 88858,
+        "media": 1583.68
       },
       "ip": {
-        "num": 14214,
-        "media": 1311.67
+        "num": 14220,
+        "media": 1309.52
       },
       "viu": {
-        "num": 32928,
-        "media": 961.14
+        "num": 32971,
+        "media": 961.03
       },
       "orf": {
-        "num": 3970,
-        "media": 612.28
+        "num": 3976,
+        "media": 611.16
       },
       "fam": {
-        "num": 1114,
-        "media": 921.99
+        "num": 1112,
+        "media": 923.19
       }
     },
     "25": {
       "nombre": "Lleida",
       "total": {
-        "num": 105845,
-        "media": 1253.74
+        "num": 106033,
+        "media": 1254.4
       },
       "jub": {
-        "num": 67480,
-        "media": 1430.3
+        "num": 67648,
+        "media": 1431.25
       },
       "ip": {
-        "num": 11777,
-        "media": 1220.83
+        "num": 11756,
+        "media": 1221.73
       },
       "viu": {
-        "num": 23417,
-        "media": 862.87
+        "num": 23433,
+        "media": 862.71
       },
       "orf": {
-        "num": 3107,
-        "media": 496.96
+        "num": 3132,
+        "media": 494.66
       },
       "fam": {
         "num": 64,
@@ -712,402 +712,402 @@
     "26": {
       "nombre": "La Rioja",
       "total": {
-        "num": 76673,
-        "media": 1367.39
+        "num": 76822,
+        "media": 1367.87
       },
       "jub": {
-        "num": 53272,
-        "media": 1527.74
+        "num": 53397,
+        "media": 1528.72
       },
       "ip": {
-        "num": 5273,
-        "media": 1290.38
+        "num": 5269,
+        "media": 1289.76
       },
       "viu": {
-        "num": 16016,
-        "media": 966.39
+        "num": 16021,
+        "media": 965.75
       },
       "orf": {
-        "num": 1939,
-        "media": 532.8
+        "num": 1962,
+        "media": 532.3
       },
       "fam": {
         "num": 173,
-        "media": 814.34
+        "media": 812.25
       }
     },
     "27": {
       "nombre": "Lugo",
       "total": {
-        "num": 112489,
-        "media": 1093.6
+        "num": 112502,
+        "media": 1094.71
       },
       "jub": {
-        "num": 70266,
-        "media": 1246.21
+        "num": 70304,
+        "media": 1247.43
       },
       "ip": {
-        "num": 12428,
-        "media": 1137.31
+        "num": 12416,
+        "media": 1137.17
       },
       "viu": {
-        "num": 25834,
-        "media": 735.69
+        "num": 25812,
+        "media": 737.02
       },
       "orf": {
-        "num": 2907,
-        "media": 546.19
+        "num": 2921,
+        "media": 545.99
       },
       "fam": {
-        "num": 1054,
-        "media": 686.16
+        "num": 1049,
+        "media": 686.48
       }
     },
     "28": {
       "nombre": "Madrid",
       "total": {
-        "num": 1309456,
-        "media": 1590.21
+        "num": 1312294,
+        "media": 1590.62
       },
       "jub": {
-        "num": 899216,
-        "media": 1803.58
+        "num": 901729,
+        "media": 1803.77
       },
       "ip": {
-        "num": 99187,
-        "media": 1358.74
+        "num": 99240,
+        "media": 1358.49
       },
       "viu": {
-        "num": 273675,
-        "media": 1106.12
+        "num": 273954,
+        "media": 1106.09
       },
       "orf": {
-        "num": 34645,
-        "media": 589.95
+        "num": 34651,
+        "media": 590.15
       },
       "fam": {
-        "num": 2733,
-        "media": 938.73
+        "num": 2720,
+        "media": 940.66
       }
     },
     "29": {
       "nombre": "Málaga",
       "total": {
-        "num": 303600,
-        "media": 1258.81
+        "num": 304393,
+        "media": 1258.95
       },
       "jub": {
-        "num": 187641,
-        "media": 1445.81
+        "num": 188342,
+        "media": 1445.76
       },
       "ip": {
-        "num": 33540,
-        "media": 1232.0
+        "num": 33473,
+        "media": 1231.86
       },
       "viu": {
-        "num": 68182,
-        "media": 906.63
+        "num": 68319,
+        "media": 906.34
       },
       "orf": {
-        "num": 12450,
-        "media": 511.18
+        "num": 12475,
+        "media": 511.62
       },
       "fam": {
-        "num": 1787,
-        "media": 773.05
+        "num": 1784,
+        "media": 774.31
       }
     },
     "30": {
       "nombre": "Murcia",
       "total": {
-        "num": 274966,
-        "media": 1236.46
+        "num": 276064,
+        "media": 1236.69
       },
       "jub": {
-        "num": 165931,
-        "media": 1434.52
+        "num": 166677,
+        "media": 1434.51
       },
       "ip": {
-        "num": 33308,
-        "media": 1144.94
+        "num": 33447,
+        "media": 1145.87
       },
       "viu": {
-        "num": 62258,
-        "media": 908.65
+        "num": 62401,
+        "media": 908.76
       },
       "orf": {
-        "num": 11761,
-        "media": 505.56
+        "num": 11823,
+        "media": 504.16
       },
       "fam": {
-        "num": 1708,
-        "media": 762.35
+        "num": 1716,
+        "media": 764.83
       }
     },
     "31": {
       "nombre": "Navarra",
       "total": {
-        "num": 151067,
-        "media": 1573.89
+        "num": 151475,
+        "media": 1574.44
       },
       "jub": {
-        "num": 105872,
-        "media": 1764.72
+        "num": 106217,
+        "media": 1765.3
       },
       "ip": {
-        "num": 10478,
-        "media": 1490.62
+        "num": 10477,
+        "media": 1489.54
       },
       "viu": {
-        "num": 30166,
-        "media": 1078.93
+        "num": 30221,
+        "media": 1079.04
       },
       "orf": {
-        "num": 4192,
-        "media": 582.89
+        "num": 4199,
+        "media": 583.03
       },
       "fam": {
-        "num": 359,
-        "media": 889.74
+        "num": 361,
+        "media": 886.07
       }
     },
     "32": {
       "nombre": "Ourense",
       "total": {
-        "num": 109339,
-        "media": 1035.01
+        "num": 109804,
+        "media": 1034.06
       },
       "jub": {
-        "num": 67532,
-        "media": 1150.92
+        "num": 67806,
+        "media": 1150.27
       },
       "ip": {
-        "num": 13576,
-        "media": 1149.81
+        "num": 13614,
+        "media": 1149.24
       },
       "viu": {
-        "num": 24241,
-        "media": 722.93
+        "num": 24371,
+        "media": 721.74
       },
       "orf": {
-        "num": 2813,
-        "media": 531.12
+        "num": 2839,
+        "media": 528.83
       },
       "fam": {
-        "num": 1177,
-        "media": 691.87
+        "num": 1174,
+        "media": 692.0
       }
     },
     "33": {
       "nombre": "Asturias",
       "total": {
-        "num": 303730,
-        "media": 1583.96
+        "num": 304047,
+        "media": 1583.46
       },
       "jub": {
-        "num": 189609,
-        "media": 1841.83
+        "num": 189934,
+        "media": 1840.76
       },
       "ip": {
-        "num": 28398,
-        "media": 1404.4
+        "num": 28367,
+        "media": 1404.17
       },
       "viu": {
-        "num": 75089,
-        "media": 1118.16
+        "num": 75096,
+        "media": 1117.98
       },
       "orf": {
-        "num": 8558,
-        "media": 673.85
+        "num": 8575,
+        "media": 673.6
       },
       "fam": {
-        "num": 2076,
-        "media": 1088.48
+        "num": 2075,
+        "media": 1088.79
       }
     },
     "34": {
       "nombre": "Palencia",
       "total": {
-        "num": 44823,
-        "media": 1410.65
+        "num": 44918,
+        "media": 1410.2
       },
       "jub": {
-        "num": 29252,
-        "media": 1611.95
+        "num": 29337,
+        "media": 1611.27
       },
       "ip": {
-        "num": 4071,
-        "media": 1222.53
+        "num": 4060,
+        "media": 1222.47
       },
       "viu": {
-        "num": 9923,
-        "media": 1011.36
+        "num": 9932,
+        "media": 1010.69
       },
       "orf": {
-        "num": 1298,
-        "media": 637.53
+        "num": 1309,
+        "media": 637.84
       },
       "fam": {
-        "num": 279,
-        "media": 847.86
+        "num": 280,
+        "media": 847.16
       }
     },
     "35": {
       "nombre": "Las Palmas",
       "total": {
-        "num": 203947,
-        "media": 1278.94
+        "num": 204770,
+        "media": 1279.31
       },
       "jub": {
-        "num": 114108,
-        "media": 1483.48
+        "num": 114525,
+        "media": 1483.92
       },
       "ip": {
-        "num": 35642,
-        "media": 1261.27
+        "num": 35900,
+        "media": 1261.26
       },
       "viu": {
-        "num": 43349,
-        "media": 930.64
+        "num": 43478,
+        "media": 930.74
       },
       "orf": {
-        "num": 9013,
-        "media": 533.26
+        "num": 9036,
+        "media": 533.19
       },
       "fam": {
-        "num": 1835,
-        "media": 793.97
+        "num": 1831,
+        "media": 794.79
       }
     },
     "36": {
       "nombre": "Pontevedra",
       "total": {
-        "num": 256287,
-        "media": 1232.93
+        "num": 256861,
+        "media": 1233.03
       },
       "jub": {
-        "num": 160231,
-        "media": 1420.43
+        "num": 160627,
+        "media": 1420.6
       },
       "ip": {
-        "num": 27520,
-        "media": 1142.27
+        "num": 27606,
+        "media": 1141.13
       },
       "viu": {
-        "num": 58109,
-        "media": 872.87
+        "num": 58178,
+        "media": 872.86
       },
       "orf": {
-        "num": 8104,
-        "media": 547.77
+        "num": 8125,
+        "media": 548.08
       },
       "fam": {
-        "num": 2323,
-        "media": 770.43
+        "num": 2325,
+        "media": 772.0
       }
     },
     "37": {
       "nombre": "Salamanca",
       "total": {
-        "num": 84323,
-        "media": 1298.22
+        "num": 84458,
+        "media": 1298.54
       },
       "jub": {
-        "num": 55501,
-        "media": 1472.18
+        "num": 55600,
+        "media": 1472.52
       },
       "ip": {
-        "num": 6062,
-        "media": 1191.6
+        "num": 6071,
+        "media": 1192.05
       },
       "viu": {
-        "num": 19700,
-        "media": 941.28
+        "num": 19727,
+        "media": 941.17
       },
       "orf": {
-        "num": 2413,
-        "media": 613.58
+        "num": 2409,
+        "media": 613.81
       },
       "fam": {
-        "num": 647,
-        "media": 795.05
+        "num": 651,
+        "media": 795.02
       }
     },
     "38": {
       "nombre": "Santa Cruz de Tenerife",
       "total": {
-        "num": 182047,
-        "media": 1236.82
+        "num": 182578,
+        "media": 1237.33
       },
       "jub": {
-        "num": 105888,
-        "media": 1441.78
+        "num": 106294,
+        "media": 1441.88
       },
       "ip": {
-        "num": 27698,
-        "media": 1126.04
+        "num": 27778,
+        "media": 1126.62
       },
       "viu": {
-        "num": 40581,
-        "media": 910.63
+        "num": 40632,
+        "media": 910.58
       },
       "orf": {
-        "num": 7020,
-        "media": 518.78
+        "num": 7010,
+        "media": 519.81
       },
       "fam": {
-        "num": 860,
-        "media": 820.69
+        "num": 864,
+        "media": 819.74
       }
     },
     "39": {
       "nombre": "Cantabria",
       "total": {
-        "num": 150909,
-        "media": 1448.22
+        "num": 151165,
+        "media": 1448.4
       },
       "jub": {
-        "num": 96256,
-        "media": 1666.0
+        "num": 96476,
+        "media": 1665.75
       },
       "ip": {
-        "num": 14105,
-        "media": 1304.47
+        "num": 14104,
+        "media": 1306.21
       },
       "viu": {
-        "num": 34668,
-        "media": 1032.05
+        "num": 34705,
+        "media": 1031.97
       },
       "orf": {
-        "num": 4494,
-        "media": 609.86
+        "num": 4504,
+        "media": 609.5
       },
       "fam": {
-        "num": 1386,
-        "media": 914.74
+        "num": 1376,
+        "media": 915.7
       }
     },
     "40": {
       "nombre": "Segovia",
       "total": {
-        "num": 36605,
-        "media": 1321.05
+        "num": 36684,
+        "media": 1322.21
       },
       "jub": {
-        "num": 24399,
-        "media": 1504.32
+        "num": 24472,
+        "media": 1505.45
       },
       "ip": {
-        "num": 2869,
-        "media": 1144.64
+        "num": 2879,
+        "media": 1145.22
       },
       "viu": {
-        "num": 8144,
-        "media": 941.98
+        "num": 8143,
+        "media": 941.99
       },
       "orf": {
-        "num": 1063,
-        "media": 561.73
+        "num": 1060,
+        "media": 560.78
       },
       "fam": {
         "num": 130,
@@ -1117,325 +1117,325 @@
     "41": {
       "nombre": "Sevilla",
       "total": {
-        "num": 417465,
-        "media": 1278.23
+        "num": 418134,
+        "media": 1279.2
       },
       "jub": {
-        "num": 241217,
-        "media": 1494.17
+        "num": 241869,
+        "media": 1495.03
       },
       "ip": {
-        "num": 64967,
-        "media": 1150.83
+        "num": 64880,
+        "media": 1151.46
       },
       "viu": {
-        "num": 92529,
-        "media": 944.54
+        "num": 92583,
+        "media": 945.03
       },
       "orf": {
-        "num": 15729,
-        "media": 548.27
+        "num": 15748,
+        "media": 548.35
       },
       "fam": {
-        "num": 3023,
-        "media": 796.69
+        "num": 3054,
+        "media": 798.15
       }
     },
     "42": {
       "nombre": "Soria",
       "total": {
-        "num": 23222,
-        "media": 1344.9
+        "num": 23250,
+        "media": 1346.0
       },
       "jub": {
-        "num": 16205,
-        "media": 1517.46
+        "num": 16240,
+        "media": 1518.25
       },
       "ip": {
-        "num": 1294,
-        "media": 1249.68
+        "num": 1293,
+        "media": 1250.29
       },
       "viu": {
-        "num": 4986,
+        "num": 4979,
         "media": 917.72
       },
       "orf": {
-        "num": 670,
-        "media": 589.58
+        "num": 672,
+        "media": 595.16
       },
       "fam": {
-        "num": 67,
-        "media": 790.96
+        "num": 66,
+        "media": 792.47
       }
     },
     "43": {
       "nombre": "Tarragona",
       "total": {
-        "num": 188345,
-        "media": 1355.67
+        "num": 188947,
+        "media": 1355.71
       },
       "jub": {
-        "num": 122924,
-        "media": 1539.81
+        "num": 123282,
+        "media": 1540.33
       },
       "ip": {
-        "num": 19234,
-        "media": 1282.28
+        "num": 19298,
+        "media": 1279.95
       },
       "viu": {
-        "num": 40622,
-        "media": 947.91
+        "num": 40755,
+        "media": 948.36
       },
       "orf": {
-        "num": 5364,
-        "media": 508.6
+        "num": 5406,
+        "media": 508.3
       },
       "fam": {
-        "num": 201,
-        "media": 779.9
+        "num": 206,
+        "media": 795.92
       }
     },
     "44": {
       "nombre": "Teruel",
       "total": {
-        "num": 36667,
-        "media": 1346.82
+        "num": 36750,
+        "media": 1347.12
       },
       "jub": {
-        "num": 24097,
-        "media": 1537.2
+        "num": 24149,
+        "media": 1537.63
       },
       "ip": {
-        "num": 3643,
-        "media": 1188.41
+        "num": 3666,
+        "media": 1189.29
       },
       "viu": {
-        "num": 7844,
-        "media": 942.12
+        "num": 7846,
+        "media": 942.24
       },
       "orf": {
-        "num": 988,
-        "media": 544.66
+        "num": 995,
+        "media": 540.81
       },
       "fam": {
-        "num": 95,
-        "media": 889.07
+        "num": 94,
+        "media": 891.17
       }
     },
     "45": {
       "nombre": "Toledo",
       "total": {
-        "num": 131872,
-        "media": 1282.97
+        "num": 132292,
+        "media": 1283.41
       },
       "jub": {
-        "num": 83943,
-        "media": 1462.01
+        "num": 84243,
+        "media": 1462.46
       },
       "ip": {
-        "num": 12650,
-        "media": 1156.58
+        "num": 12716,
+        "media": 1156.37
       },
       "viu": {
-        "num": 30159,
-        "media": 962.53
+        "num": 30201,
+        "media": 962.46
       },
       "orf": {
-        "num": 4544,
-        "media": 522.2
+        "num": 4556,
+        "media": 522.69
       },
       "fam": {
         "num": 576,
-        "media": 746.15
+        "media": 746.22
       }
     },
     "46": {
       "nombre": "Valencia",
       "total": {
-        "num": 586285,
-        "media": 1331.61
+        "num": 587526,
+        "media": 1332.27
       },
       "jub": {
-        "num": 370134,
-        "media": 1532.7
+        "num": 371200,
+        "media": 1533.25
       },
       "ip": {
-        "num": 63121,
-        "media": 1216.11
+        "num": 63148,
+        "media": 1216.45
       },
       "viu": {
-        "num": 132016,
-        "media": 946.18
+        "num": 132141,
+        "media": 946.33
       },
       "orf": {
-        "num": 19942,
-        "media": 542.84
+        "num": 19970,
+        "media": 542.77
       },
       "fam": {
-        "num": 1072,
-        "media": 837.15
+        "num": 1067,
+        "media": 840.58
       }
     },
     "47": {
       "nombre": "Valladolid",
       "total": {
-        "num": 127470,
-        "media": 1498.12
+        "num": 127754,
+        "media": 1497.91
       },
       "jub": {
-        "num": 82841,
-        "media": 1722.55
+        "num": 83044,
+        "media": 1722.12
       },
       "ip": {
-        "num": 11823,
-        "media": 1221.29
+        "num": 11859,
+        "media": 1220.27
       },
       "viu": {
-        "num": 28555,
-        "media": 1088.23
+        "num": 28586,
+        "media": 1088.65
       },
       "orf": {
-        "num": 3562,
-        "media": 605.85
+        "num": 3575,
+        "media": 604.67
       },
       "fam": {
-        "num": 689,
-        "media": 865.9
+        "num": 690,
+        "media": 867.7
       }
     },
     "48": {
       "nombre": "Bizkaia",
       "total": {
-        "num": 308741,
-        "media": 1701.96
+        "num": 309155,
+        "media": 1702.41
       },
       "jub": {
-        "num": 203359,
-        "media": 1945.59
+        "num": 203703,
+        "media": 1945.97
       },
       "ip": {
-        "num": 23195,
-        "media": 1572.72
+        "num": 23223,
+        "media": 1572.89
       },
       "viu": {
-        "num": 71838,
-        "media": 1191.78
+        "num": 71867,
+        "media": 1191.87
       },
       "orf": {
-        "num": 8743,
-        "media": 688.67
+        "num": 8755,
+        "media": 688.36
       },
       "fam": {
-        "num": 1606,
-        "media": 1055.61
+        "num": 1607,
+        "media": 1056.5
       }
     },
     "49": {
       "nombre": "Zamora",
       "total": {
-        "num": 47694,
-        "media": 1199.58
+        "num": 47740,
+        "media": 1199.8
       },
       "jub": {
-        "num": 31598,
-        "media": 1353.13
+        "num": 31652,
+        "media": 1352.93
       },
       "ip": {
-        "num": 2189,
-        "media": 1152.75
+        "num": 2192,
+        "media": 1149.67
       },
       "viu": {
-        "num": 12028,
-        "media": 896.42
+        "num": 12010,
+        "media": 897.38
       },
       "orf": {
-        "num": 1472,
-        "media": 585.58
+        "num": 1479,
+        "media": 587.12
       },
       "fam": {
         "num": 407,
-        "media": 710.21
+        "media": 710.76
       }
     },
     "50": {
       "nombre": "Zaragoza",
       "total": {
-        "num": 230460,
-        "media": 1502.48
+        "num": 230887,
+        "media": 1502.44
       },
       "jub": {
-        "num": 157139,
-        "media": 1701.23
+        "num": 157570,
+        "media": 1700.96
       },
       "ip": {
-        "num": 14664,
-        "media": 1367.2
+        "num": 14647,
+        "media": 1366.57
       },
       "viu": {
-        "num": 51516,
-        "media": 1058.76
+        "num": 51493,
+        "media": 1058.34
       },
       "orf": {
-        "num": 6524,
-        "media": 581.0
+        "num": 6558,
+        "media": 580.38
       },
       "fam": {
-        "num": 617,
-        "media": 891.74
+        "num": 619,
+        "media": 893.55
       }
     },
     "51": {
       "nombre": "Ceuta",
       "total": {
-        "num": 9661,
-        "media": 1435.48
+        "num": 9699,
+        "media": 1435.68
       },
       "jub": {
-        "num": 5123,
-        "media": 1766.46
+        "num": 5152,
+        "media": 1765.84
       },
       "ip": {
-        "num": 1188,
-        "media": 1438.46
+        "num": 1191,
+        "media": 1437.58
       },
       "viu": {
-        "num": 2579,
-        "media": 1059.44
+        "num": 2591,
+        "media": 1057.33
       },
       "orf": {
-        "num": 723,
-        "media": 458.08
+        "num": 718,
+        "media": 459.36
       },
       "fam": {
-        "num": 48,
-        "media": 962.79
+        "num": 47,
+        "media": 968.55
       }
     },
     "52": {
       "nombre": "Melilla",
       "total": {
-        "num": 9311,
-        "media": 1362.79
+        "num": 9411,
+        "media": 1360.06
       },
       "jub": {
-        "num": 4871,
-        "media": 1678.5
+        "num": 4922,
+        "media": 1674.27
       },
       "ip": {
-        "num": 1428,
-        "media": 1362.11
+        "num": 1440,
+        "media": 1365.09
       },
       "viu": {
-        "num": 2242,
-        "media": 995.51
+        "num": 2268,
+        "media": 994.65
       },
       "orf": {
-        "num": 749,
-        "media": 424.07
+        "num": 761,
+        "media": 419.85
       },
       "fam": {
-        "num": 21,
-        "media": 873.54
+        "num": 20,
+        "media": 882.03
       }
     }
   }
